@@ -1,9 +1,15 @@
 name = "EmergentSteganographyDemo"
 uuid = "016363df-efa2-41ce-aabe-7e908ea64198"
+version = "0.1.0-"
 authors = ["P. Phi"]
-version = "1.0.0-DEV"
+
+[deps]
+Base64 = "2a0f44e3-6c83-55bd-87e4-b1978d98bd5f"
+BijectiveMorphisms = "e5cea73a-f0c5-479d-b77e-c222d88b476b"
 
 [compat]
+Base64 = "1.11.0"
+BijectiveMorphisms = "0.2.2"
 julia = "1.12"
 
 [extras]

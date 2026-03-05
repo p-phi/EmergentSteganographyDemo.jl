@@ -1,6 +1,9 @@
 using EmergentSteganographyDemo
 using Test
+using BijectiveMorphisms
 
 @testset "EmergentSteganographyDemo.jl" begin
-    # Write your tests here.
+    include("core.jl")
+    include("rule_library.jl")
+    include("rmccg_derivation.jl")
 end
