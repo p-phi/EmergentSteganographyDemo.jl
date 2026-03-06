@@ -95,7 +95,7 @@ chain(r1,r2,r3)
 
 The conceptual motivation behind EmergentSteganographyDemo.jl is the _Emergent Steganography Framework_.
 
-A more detailed description of the framework is available on [Zenodo](https://zenodo.org/records/placeholder).
+A more detailed description of the framework is available on [Zenodo](https://zenodo.org/records/18891284?token=eyJhbGciOiJIUzUxMiJ9.eyJpZCI6IjUxZWZkMDQ0LWU2ZDUtNDQ1YS1hMzMxLTY1OWY0NmVmYjg0MiIsImRhdGEiOnt9LCJyYW5kb20iOiI1NTBjNWI5YzRkNjU2NTE3N2YyNWZiNzJhOGJkYzliMSJ9._2VNB3LxjA7eNt8neOiZhwa5l3o3USlDVNHZ3b-uJ4q_sIVpMjaHqa7ZO6xqChAp_UY0FMzviCsQEyjKoottgg).
 
 ## 🤝 Contributing
 
