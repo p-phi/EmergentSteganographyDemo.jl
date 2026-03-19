@@ -21,7 +21,7 @@ struct StegoBundle{P,C}
 end
 
 # ==== Rule Struct ==== #
-struct Rule{B<:BijectiveMorphism}
+struct Rule{B<:AbstractBijectiveMorphism}
     bijection::B
     id::String
 end
