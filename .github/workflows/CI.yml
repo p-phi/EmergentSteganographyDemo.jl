@@ -36,9 +36,5 @@ jobs:
           version: ${{ matrix.version }}
           arch: ${{ matrix.arch }}
       - uses: julia-actions/cache@v2
-      - uses: julia-actions/add-julia-registry@v2
-        with:
-          registry: p-phi/p-phi-julia-package-registry
-          protocol: https
       - uses: julia-actions/julia-buildpkg@v1
       - uses: julia-actions/julia-runtest@v1
