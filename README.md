@@ -1,4 +1,4 @@
-# EmergentSteganographyDemo.jl [![Build Status](https://github.com/p-phi/EmergentSteganographyDemo.jl/actions/workflows/CI.yml/badge.svg?branch=main)](https://github.com/p-phi/EmergentSteganographyDemo.jl/actions/workflows/CI.yml?query=branch%3Amain)
+# EmergentSteganographyDemo.jl [![Build Status](https://github.com/p-phi/EmergentSteganographyDemo.jl/actions/workflows/CI.yml/badge.svg?branch=main)](https://github.com/p-phi/EmergentSteganographyDemo.jl/actions/workflows/CI.yml?query=branch%3Amain) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18891284.svg)](https://doi.org/10.5281/zenodo.18891284)
 
 > Here I am.  
 > If you know the route,  
@@ -6,7 +6,7 @@
 
 ---
 
-## Motivation
+## Introduction
 
 This package implements a proof-of-concept for the **Emergent Steganography Framework**, a method to hide a payload into a carrier via the composition of reversible rules. The composition is named _Rule Chain_ and serves as the steganographic key.
 
@@ -93,7 +93,7 @@ chain(r1,r2,r3)
 
 ## Conceptual inspiration
 
-The conceptual motivation behind EmergentSteganographyDemo.jl is the _Emergent Steganography Framework_.
+The conceptual inspiration behind EmergentSteganographyDemo.jl is the _Emergent Steganography Framework_.
 
 A more detailed description of the framework is available on [Zenodo](https://zenodo.org/records/18891284?token=eyJhbGciOiJIUzUxMiJ9.eyJpZCI6IjUxZWZkMDQ0LWU2ZDUtNDQ1YS1hMzMxLTY1OWY0NmVmYjg0MiIsImRhdGEiOnt9LCJyYW5kb20iOiI1NTBjNWI5YzRkNjU2NTE3N2YyNWZiNzJhOGJkYzliMSJ9._2VNB3LxjA7eNt8neOiZhwa5l3o3USlDVNHZ3b-uJ4q_sIVpMjaHqa7ZO6xqChAp_UY0FMzviCsQEyjKoottgg).
 
