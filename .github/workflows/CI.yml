@@ -40,4 +40,5 @@ jobs:
         with:
           localRegistry: |
             https://github.com/p-phi/p-phi-julia-package-registry.git
+          git_cli: true
       - uses: julia-actions/julia-runtest@v1
